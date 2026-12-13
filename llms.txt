@@ -1,12 +1,12 @@
 # Berkeley J. Dietvorst — Research papers
 
-> Research papers by Berkeley J. Dietvorst, University of Chicago Booth School of Business. This catalog contains citations, abstracts or clearly labeled substitutes, and links to paper pages and full-text PDFs.
+> Research papers by Berkeley J. Dietvorst, University of Chicago Booth School of Business. This catalog contains citations, abstracts or clearly labeled substitutes, and links to paper pages with searchable full text and to the source PDFs.
 
 Base URL: https://bdietvorst.github.io/papers/
 
 [Research index](https://bdietvorst.github.io/papers/) · [Chicago Booth research page](https://faculty.chicagobooth.edu/berkeley-dietvorst/research)
 
-There are 15 published papers and one working paper in this collection. Each paper has a separate HTML page with citation metadata and a direct PDF link. The HTML pages and PDFs are in the same directory.
+There are 15 published papers and one working paper in this collection. Each paper has a separate HTML page with citation metadata, automatically converted full text, and a direct PDF link. The linked PDF is the authoritative text of the paper. Figures and tables are reproduced with searchable source text; no unprinted chart values are estimated. The HTML pages and PDFs are in the same directory.
 
 Abstracts and the standfirst are reproduced from the linked PDFs, with line-break and typographic normalization. The PNAS letter has an AI-generated summary rather than an author-written abstract. Publication years below are the journal issue years; the working paper is identified by its first-posted year. The PDFs may be author manuscripts rather than the publisher’s version of record. Copyright and license terms apply to each individual paper.
 
